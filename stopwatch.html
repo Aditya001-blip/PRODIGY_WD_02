@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Modern Stopwatch App</title>
+    <link rel="stylesheet" href="style47.css">
+</head>
+<body>
+
+    <main class="app-wrapper">
+        <section class="card">
+
+            <!-- Header -->
+            <header class="header">
+                <h1>⏱ Stopwatch</h1>
+                <p class="subtitle">
+                    Measure time accurately using a simple and interactive stopwatch
+                    built with HTML, CSS, and JavaScript.
+                </p>
+            </header>
+
+            <!-- Display -->
+            <section class="time-display">
+                <span id="display">00:00:00</span>
+            </section>
+
+            <!-- Controls -->
+            <section class="controls">
+                <button class="btn start" onclick="start()">Start</button>
+                <button class="btn pause" onclick="pause()">Pause</button>
+                <button class="btn reset" onclick="reset()">Reset</button>
+                <button class="btn lap" onclick="lap()">Lap</button>
+            </section>
+
+            <!-- Lap Section -->
+            <section class="laps-section">
+                <h3>Lap Times</h3>
+                <ul id="laps"></ul>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>
+                    HTML for structure | CSS for design | JavaScript for functionality
+                </p>
+            </footer>
+
+        </section>
+    </main>
+
+    <script src="stopwatch.js"></script>
+</body>
+</html>

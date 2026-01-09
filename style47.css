@@ -1,0 +1,132 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* App wrapper */
+.app-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Card container */
+.card {
+    background: #ffffff;
+    width: 380px;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Header section */
+.header h1 {
+    font-size: 28px;
+    color: #1f4037;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Time display */
+.time-display {
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+    color: #ffffff;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* Controls section */
+.controls {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Button colors */
+.start {
+    background-color: #28a745;
+    color: white;
+}
+
+.pause {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.reset {
+    background-color: #dc3545;
+    color: white;
+}
+
+.lap {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Hover effect */
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Laps section */
+.laps-section h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #1f4037;
+}
+
+#laps {
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+#laps li {
+    background: #f1f1f1;
+    margin: 4px 0;
+    padding: 6px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 15px;
+    font-size: 11px;
+    color: #777;
+}
